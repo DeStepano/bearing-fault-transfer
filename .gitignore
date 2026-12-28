@@ -20,3 +20,8 @@ reports/*.html
 *.mat
 *.rar
 *.zip
+
+# Reproducible figures used in the defense
+!reports/harmonic_mlp_learning.png
+!reports/harmonic_mlp_comparison.png
+!reports/harmonic_mlp_regularized_comparison.png

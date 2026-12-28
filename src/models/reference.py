@@ -1,9 +1,6 @@
 """Classify one measurement or a series against a same-condition reference library."""
 from pathlib import Path
 import numpy as np
-from scripts.order_data import features
-from scripts.order_train import design
-from scripts.regime_neighbors import compare
 from src.data.catalog import CONDITION_SETTINGS
 
 
@@ -29,6 +26,9 @@ def read_signals(paths,mode):
 
 
 def series(paths,mode,library="outputs/order/library.npz"):
+    from scripts.order_data import features
+    from scripts.order_train import design
+    from scripts.regime_neighbors import compare
     rows = [features(x,speed) for x,speed in read_signals(paths,mode)]
     if len(np.unique(rows,axis=0))!=len(rows):
         raise ValueError("В серии есть повторные записи.")
