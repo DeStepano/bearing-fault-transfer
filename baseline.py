@@ -51,6 +51,9 @@ def features(x):
 
 
 def main():
+    import torch
+    if not Path("/kaggle/working").is_dir() or not torch.cuda.is_available() or "T4" not in torch.cuda.get_device_name():
+        raise RuntimeError("Training requires Kaggle T4")
     records = [(load, label, features(windows(cwru(row[load]), 48000)))
                for label, rows in FILES.items() for row in rows for load in range(3)]
     print(len(records), "records,", sum(len(x) for _, _, x in records), "windows")
