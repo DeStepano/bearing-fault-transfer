@@ -1,6 +1,6 @@
 # Диагностика дефектов подшипников по вибрации
 
-[Презентация для защиты · 19 слайдов](reports/defense.pdf) · [Google Slides](https://docs.google.com/presentation/d/1NtUBZsbCgfTCMFeBh8K-FybwAGXINo_BCaqP7EjKpvY/edit?usp=sharing) · [Результаты на новых типоразмерах](reports/transfer.md)
+[Презентация для защиты · 16 слайдов](reports/defense.pdf) · [Google Slides](https://docs.google.com/presentation/d/1NtUBZsbCgfTCMFeBh8K-FybwAGXINo_BCaqP7EjKpvY/edit?usp=sharing) · [Результаты на новых типоразмерах](reports/transfer.md)
 
 Определяем, исправен ли подшипник и какое кольцо повреждено. Проверяем, как меняется качество при смене скорости, нагрузки, датчиков и стенда. Для сравнения используем три открытых корпуса.
 
